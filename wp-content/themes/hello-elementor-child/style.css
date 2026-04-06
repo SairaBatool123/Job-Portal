@@ -1,0 +1,1163 @@
+/*
+	Theme Name: Hello Elementor Child
+	Template: hello-elementor
+	Theme URI: https://elementor.com/hello-theme/?utm_source=wp-themes&utm_campaign=theme-uri&utm_medium=wp-dash
+	Description: Hello Elementor is a lightweight and minimalist WordPress theme that was built specifically to work seamlessly with the Elementor site builder plugin. The theme is free, open-source, and designed for users who want a flexible, easy-to-use, and customizable website. The theme, which is optimized for performance, provides a solid foundation for users to build their own unique designs using the Elementor drag-and-drop site builder. Its simplicity and flexibility make it a great choice for both beginners and experienced Web Creators.
+	Author: Elementor Team
+	Author URI: https://elementor.com/?utm_source=wp-themes&utm_campaign=author-uri&utm_medium=wp-dash
+	Version: 3.4.7
+	Stable tag: 3.4.7
+	Requires at least: 6.0
+	Tested up to: 6.8
+	Requires PHP: 7.4
+	License: GNU General Public License v3 or later.
+	License URI: https://www.gnu.org/licenses/gpl-3.0.html
+	Text Domain: hello-elementor
+	Tags: accessibility-ready, flexible-header, custom-colors, custom-menu, custom-logo, featured-images, rtl-language-support, threaded-comments, translation-ready,
+*/
+/*archive job page css */
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@100..900&display=swap');
+
+/* Poori website par apply karne ke liye */
+* {
+    font-family: 'Archivo', sans-serif;
+
+}
+
+/* Behtar control ke liye body par bhi set karein */
+body {
+    font-family: 'Archivo', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background: black !important;
+    color: white !important;
+}
+
+.jobs-container {
+    max-width: 1200px;
+    margin: 80px auto;
+    /* TOP SPACE + center */
+    display: flex;
+    gap: 20px;
+    padding: 0 5px;
+    /* left right equal space */
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.jobs-banner {
+    background-color: #353535;
+    color: #4A78ED;
+    /* color:#fff;  */
+    height: 40vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.jobs-sidebar {
+    width: 34%;
+    background: #353535;
+    padding: 25px;
+    border-radius: 15px;
+    color: white !important;
+}
+
+.filter-box {
+    margin-bottom: 25px;
+}
+
+.filter-box h4 {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+/* Inputs */
+.jobs-sidebar input[type="text"],
+.jobs-sidebar select {
+    width: 100%;
+    padding: 10px 34px;
+    border-radius: 10px;
+    border: 1px solid #fff;
+    background: #ddd;
+    font-size: 14px;
+}
+
+/* Checkbox Item */
+.check-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+.check-item input {
+    margin-right: 8px;
+}
+
+.check-item span {
+    flex: 1;
+}
+
+.check-item small {
+    background: #4b4a4a;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 11px;
+    color: #4A78ED;
+}
+
+/* Show More Button */
+.show-more {
+    width: 100%;
+    background: white;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+/* Salary */
+.salary-text {
+    font-size: 13px;
+    margin: 10px 0;
+}
+
+
+
+/* Apply Button */
+.apply-btn [type=button], [type=submit] {
+    width: 100%;
+    background: #4A78ED!important;
+    color: #fff !important;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.apply-btn [type=button], [type=submit]:hover{
+ background:#fff !important;
+    color: #4A78ED!important;
+}
+/* Tags */
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tags span {
+    background: #d7ecec;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.jobs-list {
+    width: 85%;
+}
+
+.job-card {
+    position: relative;
+    /* Default border color */
+    border: 2px solid #353535;
+    border-radius: 15px;
+    padding: 20px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    /* Transition zaroori hai smooth effect ke liye */
+    transition: 0.3s ease-in-out;
+}
+
+.job-card:hover {
+    border-color: #4A78ED;
+}
+
+.job-card h3 a {
+    text-decoration: none;
+    color: white;
+}
+
+ .h3 a:hover{
+color: white;
+text-decoration: none;
+} 
+
+
+.job-card:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    border-color: white;
+}
+
+/* FLEX HEADER */
+.job-header-flex {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Logo */
+.company-logo-box {
+    width: 60px;
+    height: 60px;
+    background: #353535;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+}
+
+.company-logo-box img {
+    width: 40px;
+    height: 40px;
+}
+
+/* Meta pills */
+.meta-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.meta-pills span {
+    background: #353535;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.job-detailss-btn {
+    text-decoration: none;
+}
+
+/* Button same line RIGHT */
+.job-detailss-btn {
+    margin-left: auto;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    background: #4A78ED;
+}
+
+.comments-area a,
+.page-content a {
+    text-decoration: none;
+}
+
+.job-detailss-btn:hover {
+    background: white;
+    color: #4773CC;
+    text-decoration: none;
+}
+
+
+.sort-form {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+.sort-form select {
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 13px;
+    width: auto;
+    background: #fff;
+    cursor: pointer;
+
+}
+
+/* Common icon container */
+.input-icon {
+    position: relative;
+}
+
+.input-icon i {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #555;
+    pointer-events: none;
+    /* So icon doesn’t block selection */
+}
+
+/* Input and select padding to make space for icon */
+.input-icon input,
+.input-icon select {
+    padding-left: 30px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+/*top companies */
+.top-companies {
+    text-align: center;
+    padding: 50px 0;
+    background: black;
+    color: white !important;
+}
+
+.company-cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 30px;
+
+}
+
+.company-card {
+    /* background: white; */
+    background: #353535;
+    border-radius: 15px;
+    padding: 20px;
+    width: 220px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+.company-card i {
+    font-size: 30px;
+    margin-bottom: 10px;
+    display: inline-block;
+}
+
+.company-card h3 {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.company-card p {
+    font-size: 14px;
+    /* color: #666; */
+}
+
+.company-card span {
+    display: inline-block;
+    margin-top: 10px;
+    color: #4A78ED;
+    background: #4b4a4a;
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-size: 12px;
+}
+
+.pagination {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin: 30px 0;
+    flex-wrap: wrap;
+    /* mobile-friendly */
+}
+
+/* page number buttuns*/
+.pagination a,
+.pagination span {
+    display: inline-block;
+    padding: 10px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid white;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.pagination .page-numbers {
+    padding: 8px 12px;
+    margin: 2px;
+    border: 1px solid #ddd;
+    text-decoration: none;
+    color: #fff;
+}
+
+.pagination .current {
+    background: #4A78ED;
+    color:#fff ;
+    border-color: white;
+    cursor: default;
+}
+
+.pagination a:hover {
+    background: #4A78ED;
+    color: #fff;
+    border-color: white;
+}
+
+/* Optional: Previous/Next buttons same style */
+.pagination .prev,
+.pagination .next {
+    background: black;
+    color: white;
+    border-color: white;
+}
+
+.pagination .prev:hover,
+.pagination .next:hover {
+    background: #4A78ED ;
+    color: #fff;
+    border-color: white;
+}
+
+.job-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 10px 0;
+}
+
+.job-meta span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 13px;
+    color: #555;
+    background: #f1f5f5;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+
+
+.tags a.job-tag {
+    background: #4A78ED !important;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    text-decoration: none;
+    color: white !important;
+    margin: 3px;
+    display: inline-block;
+    transition: 0.2s;
+}
+
+.tags a.job-tag:hover {
+    background: white !important;
+    color: #4A78ED !important;
+}
+
+
+/*single page 
+
+/* 1. Header Banner */
+.job-details-banner {
+    background: #000;
+    color: #fff;
+    height: 40vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    font-weight: bold;
+
+}
+
+/* 2. Main Layout */
+.single-job-container {
+    background: black !important;
+    padding-bottom: 80px;
+    color: white !important;
+}
+
+.single-job-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    gap: 30px;
+    padding: 50px 0px 0px 0px;
+    background-color: #000;
+}
+
+.job-left-column {
+    width: 90%;
+}
+
+.job-right-sidebar {
+    width: 30%;
+}
+
+/* 3. Left Cards */
+.job-header-card,
+.job-body-content,
+.related-jobs-area,
+.sidebar-box {
+    background: #202225 !important;
+    padding: 30px;
+    border-radius: 15px;
+    color: white !important;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    margin-bottom: 25px;
+    margin-top: 15px;
+}
+
+.company-logo-box {
+    width: 60px;
+    height: 60px;
+    background: #353535;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 24px;
+    color: white;
+}
+
+.meta-pills span {
+    background: #353535;
+    color: white;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    margin-right: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* Alignment fix */
+.job-header-flex {
+    display: flex;
+    align-items: center;
+    /* Heading aur Icon ko barabar karega */
+    gap: 20px;
+}
+
+/* Pink color hatane ke liye specific rule */
+.meta-pills span a {
+    color: white !important;
+    /* Green color force karega */
+    text-decoration: none !important;
+}
+
+.meta-pills span a:hover {
+    color: #4A78ED !important;
+    text-decoration: underline !important;
+}
+
+/* List with Checkmarks */
+.list-check-style ul {
+    list-style: none;
+    padding: 0;
+}
+
+.list-check-style li {
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 10px;
+}
+
+.list-check-style li::before {
+    content: "\f00c";
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    position: absolute;
+    left: 0;
+    color: white;
+}
+
+/* 4. Sidebar Overview */
+.overview-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid #f1f1f1;
+    font-size: 14px;
+}
+
+.overview-item span i {
+    width: 20px;
+}
+
+.apply-full-btn {
+    display: inline-block;
+    /* important for <a> */
+    width: 100%;
+    background: #4A78ED;
+    color: #fff !important;
+    border: none;
+    /* <a> me ye default border hatane ke liye */
+    padding: 15px;
+    border-radius: 10px;
+    font-weight: bold;
+    text-align: center;
+    /* <a> text center karne ke liye */
+    text-decoration: none;
+    /* <a> underline hatane ke liye */
+    cursor: pointer;
+}
+
+.apply-full-btn:hover {
+    background:#4A78ED ;
+    color: #fff !important;
+}
+/*contact btn*/
+.apply-btn4{
+     background: #ffffff !important;
+     border: 1px solid white !important;
+    color:#4A78ED !important;
+
+}
+.apply-btn4:hover{
+     background: #4A78ED !important;
+    color: #fff !important;
+}
+
+/* 5. Message Form Styling  */
+.custom-cf7-style input,
+.custom-cf7-style textarea {
+    width: 100%;
+    background: #f0f7f7;
+    border: 1px solid #e0eeee;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.custom-cf7-style input[type="submit"] {
+    border: none;
+    width: auto;
+    padding: 10px 25px;
+    cursor: pointer;
+}
+
+/* Related Section Container */
+.related-jobs-area h3 {
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+/* Card Structure */
+.rel-card {
+    background: black;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px;
+    margin-bottom: 24px;
+    transition: 0.3s;
+}
+
+.rel-card:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    border-color: white;
+}
+
+/* Flex Layout like Header */
+.rel-card-flex {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Logo Box like Header */
+.rel-logo-box {
+    width: 50px;
+    height: 50px;
+    background: #353535;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+/* Title and Meta */
+.rel-title-meta h4 {
+    margin: 0 0 5px 0;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.rel-meta-pills {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+
+}
+
+.rel-meta-pills span {
+    font-size: 14px;
+    color: #777;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.rel-meta-pills span i {
+    color: white;
+}
+
+/* Pink Color Fix for Category Links inside Related Jobs */
+.rel-meta-pills span a {
+    color: #777 !important;
+    text-decoration: none !important;
+}
+
+/* Button on the Right side */
+.rel-card-flex .job-details-btn {
+    margin-left: auto;
+    background: #4A78ED!important ;
+    color: white !important;
+    padding: 8px 15px !important;
+    border-radius: 8px !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    text-decoration: none;
+}
+
+.rel-card-flex .job-details-btn:hover {
+    background: white !important;
+    color: #4A78ED!important;
+}
+
+/* Sidebar Contact Box Styling */
+.contact-box {
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.contact-box h4 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: white;
+}
+
+/* Contact Form 7 Elements Fix */
+.custom-cf7-style .wpcf7-form-control-wrap {
+    display: block;
+    margin-bottom: 15px;
+}
+
+/* Inputs (Name, Email, Message) */
+.custom-cf7-style input[type="text"],
+.custom-cf7-style input[type="email"],
+.custom-cf7-style textarea {
+    width: 100%;
+    background-color: #f0f7f7 !important;
+    /* Wohi light green shade */
+    border: 1px solid #e2eeee !important;
+    border-radius: 10px !important;
+    padding: 12px 15px !important;
+    font-size: 14px;
+    color: #555;
+    box-sizing: border-box;
+}
+
+/* Textarea height fix */
+.custom-cf7-style textarea {
+    height: 120px;
+    resize: none;
+}
+
+/* Remove Labels (Agar aapne dashboard mein labels likhe hain) */
+.custom-cf7-style label {
+    display: block;
+    width: 100%;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #666;
+}
+
+/* Submit Button - Full Width & Green */
+.custom-cf7-style input[type="submit"] {
+    width: 100%;
+    background: #4A78ED!important ;
+    color: #fff !important;
+    border: none !important;
+    padding: 15px !important;
+    border-radius: 10px !important;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin-top: 10px;
+}
+
+.custom-cf7-style input[type="submit"]:hover {
+    background: white!important;
+    box-shadow: 0 5px 15px rgba(32, 201, 151, 0.3);
+    color: #4A78ED !important;
+}
+
+/* Error/Success Messages hide */
+.wpcf7-response-output {
+    margin: 10px 0 0 !important;
+    padding: 10px !important;
+    font-size: 12px;
+    border-radius: 8px;
+}
+
+/* Container for input and icon */
+.input-with-icon {
+    position: relative;
+    margin-bottom: 15px;
+}
+
+/* Icon Styling */
+.input-with-icon i {
+    position: absolute;
+    left: 15px;
+    top: 40px;
+    /* Adjust according to input height */
+    color: rgb(0, 0, 0);
+    /* Green color for icons */
+    font-size: 14px;
+    z-index: 10;
+}
+
+/* Textarea icon position fix */
+.input-with-icon textarea+i {
+    top: 15px;
+}
+
+/* Inputs Styling (Adjusting padding for icons) */
+.custom-cf7-style input[type="text"],
+.custom-cf7-style input[type="email"],
+.custom-cf7-style input[type="tel"],
+.custom-cf7-style textarea {
+    width: 100% !important;
+    background-color: #f0f7f7 !important;
+    border: 1px solid #e2eeee !important;
+    border-radius: 10px !important;
+    padding: 12px 15px 12px 40px !important;
+    /* Left padding 40px taki icon ki jagah bane */
+    font-size: 14px;
+    color: #555;
+    box-sizing: border-box;
+}
+
+/* Submit Button - Full Width */
+.custom-cf7-style [type="submit"] {
+    width: 100%;
+    background: white !important;
+    color: #fff !important;
+    border: none !important;
+    padding: 15px !important;
+    border-radius: 10px !important;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+.company-logo-box i {
+    font-size: 24px !important;
+    /* Size chota karne ke liye */
+}
+
+
+/* Apply button */
+.wpcf7-form-control .apply-btn1 {
+    color: white;
+    /* Text color */
+    background-color: black;
+    /* Background color */
+    border: 2px solid blue;
+    /* Border color */
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 16px;
+}
+
+/* Hover state */
+.wpcf7-form-control .apply-btn1:hover {
+    background-color: blue;
+    /* Hover background */
+    color: white;
+    /* Hover text color */
+}
+
+/* Tags ko Meta Pills jaisa banane ke liye */
+.tags-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.tag-pill {
+    background: #4A78ED!important;
+    /* Light Green */
+    color: white !important;
+    /* Dark Green Text */
+    padding: 6px 15px !important;
+    border-radius: 20px !important;
+    font-size: 13px !important;
+    font-weight: 500;
+    display: inline-block;
+}
+
+/* Related Jobs Heading ko acha karne ke liye */
+.related-jobs-area h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: white;
+    position: relative;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid white;
+    /* Niche ek light line */
+}
+
+/* Links ka default pink/blue color khatam karne ke liye */
+.meta-pills span,
+.rel-meta-pills span,
+.tag-pill {
+    text-decoration: none !important;
+    pointer-events: none;
+    /* Click nahi hoga */
+}
+
+.top-time-tag {
+    background: #353535 !important;
+    color: white !important;
+    padding: 5px 15px !important;
+    border-radius: 25px !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    display: inline-block !important;
+    margin-bottom: 10px !important;
+}
+
+/* ===== search Page ===== */
+.job-excerpt {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.no-results {
+    text-align: center;
+    padding: 60px;
+    background-color: #f5f5f5;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.no-results h2 {
+    color: #4A78ED;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.no-results p {
+    color: #777;
+    font-size: 16px;
+}
+
+/* ===== 404 Page ===== */
+
+.cs-404-container {
+     margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 20px;
+   
+}
+
+.cs-404-box {
+    background: #fff;
+    padding: 50px 40px;
+    border-radius: 15px;
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Big 404 */
+.cs-404-title {
+    font-size: 80px;
+    font-weight: bold;
+    color: #667eea;
+    margin-bottom: 10px;
+}
+
+/* Subtitle */
+.cs-404-subtitle {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* Text */
+.cs-404-text {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+/* Search box spacing */
+.cs-404-search {
+    margin-bottom: 25px;
+}
+
+/* Button */
+.cs-404-home-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #667eea;
+    color: #fff;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.cs-404-home-btn:hover {
+    background: #5a67d8;
+}
+
+/* ===== google recaptcha ===== */
+.g-recaptcha iframe {
+    transform: scale(0.85);
+    transform-origin: 0 0;
+}
+
+/*home page menu categories css*/
+.home-job-cats ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: block;
+    text-align: center;
+}
+
+.home-job-cats li {
+    display: inline-block;
+    width: 23.5%;
+    margin-bottom: 15px;
+    padding: 0 5px;
+}
+
+/* .home-job-cats li a {
+	width: 100%;
+	text-align: center;
+	color: #333333;
+	padding: 15px 10px 10px 10px;
+	box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+	display: inline-block;
+    border-radius: 5px;
+} */
+.home-job-cats li a {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    text-align: center;
+    color: #333333;
+    padding: 15px 10px 15px 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    /* height: 160px;  */
+}
+
+.home-job-cats li a>i {
+    text-align: center;
+    width: 100% !important;
+    display: inline-block !important;
+    font-size: 3em !important;
+    margin-right: 0 !important;
+    margin-bottom: 30px;
+    margin-top: 0 !important;
+}
+
+.home-job-cats li a span {
+    display: inline-block;
+    width: 100%;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.home-job-cats li a:hover {
+    color: #4A78ED;
+}
+
+.no-bot-margin .elementor-widget:not(:last-child) {
+    margin-bottom: 0px !important;
+}
+
+.um-do-search.um-button {
+    background-color: #f0f0f0;
+    color: #333333;
+}
+
+/*  */
+.pagination {
+    color: white;
+}
+
+#salarySlider {
+    margin: 20px 0;
+    height: 6px;
+    width: 66%;
+}
+
+/* Grey background line */
+#salarySlider .noUi-target {
+    background: #e0e0e0;
+    border-radius: 10px;
+    border: none;
+    box-shadow: none;
+}
+
+/* Green active line */
+.noUi-connect {
+    background: #4A78ED;
+}
+
+/* Handles (circles) */
+#salarySlider .noUi-handle {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #4A78ED;
+    border: none;
+    box-shadow: none;
+    top: -7px;
+    cursor: pointer;
+}
+
+/* Remove default lines inside handle */
+#salarySlider .noUi-handle:before,
+#salarySlider .noUi-handle:after {
+    display: none;
+}
+.elementor a {
+    text-decoration: none !important;
+}
+

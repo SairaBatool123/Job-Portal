@@ -1,0 +1,95 @@
+# -----------------------------
+
+# WordPress Core (ignore)
+
+# -----------------------------
+
+/wp-admin/
+/wp-includes/
+/index.php
+/license.txt
+/readme.html
+/wp-*.php
+/xmlrpc.php
+
+# -----------------------------
+
+# Configuration (ignore)
+
+# -----------------------------
+
+wp-config.php
+/.htaccess
+
+# -----------------------------
+
+# Uploads (ignore)
+
+# -----------------------------
+
+/wp-content/uploads/
+
+# -----------------------------
+
+# Cache & Logs (ignore)
+
+# -----------------------------
+
+/wp-content/cache/
+/wp-content/wflogs/
+/wp-content/updraft/
+/wp-content/aiowps_backups/
+*.log
+
+# -----------------------------
+
+# Ignore all plugins
+
+# -----------------------------
+
+/wp-content/plugins/*
+
+# Ignore cache & plugin files
+/wp-content/advanced-cache.php
+/wp-content/wpo-cache/
+/wp-content/royal-backup-reset/
+/wp-content/plugins/wordfence-waf.php
+/wp-content/index.php
+
+# Allow custom plugins
+
+!/wp-content/plugins/job-portal-plugin/
+!/wp-content/plugins/job-portal-plugin/**
+
+!/wp-content/plugins/latest-jobs-shortcode/
+!/wp-content/plugins/latest-jobs-shortcode/**
+
+# -----------------------------
+
+# Ignore all themes
+
+# -----------------------------
+
+/wp-content/themes/*
+
+# Allow my custom theme
+
+!/wp-content/themes/hello-elementor-child/
+!/wp-content/themes/hello-elementor-child/**
+
+# -----------------------------
+
+# Ignore example themes
+
+# -----------------------------
+
+/wp-content/themes/twenty*
+
+# -----------------------------
+
+# OS files
+
+# -----------------------------
+
+.DS_Store
+Thumbs.db
